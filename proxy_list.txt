@@ -1344,6 +1344,7 @@ DOMAIN-SUFFIX,alibabacloud.com.hk
 DOMAIN-SUFFIX,alibabacloud.com.my
 DOMAIN-SUFFIX,alibabacloud.com.sg
 DOMAIN-SUFFIX,alibabacloud.com.tw
+DOMAIN-SUFFIX,alibabacloudsso.com
 DOMAIN-SUFFIX,alicloud.com
 DOMAIN-SUFFIX,alienware.ae
 DOMAIN-SUFFIX,alienware.at
@@ -26565,7 +26566,6 @@ DOMAIN-SUFFIX,full:api.viu.now.com
 DOMAIN-SUFFIX,full:apkmirror.disqus.com
 DOMAIN-SUFFIX,full:apl-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,full:apple-tv-plus-press.apple.com
-DOMAIN-SUFFIX,full:apple.com.akadns.net
 DOMAIN-SUFFIX,full:appleworldwidedeveloper.hb-api.omtrdc.net
 DOMAIN-SUFFIX,full:appleworldwidedeveloper.sc.omtrdc.net
 DOMAIN-SUFFIX,full:appsgenaiserver-pa.clients.google.com
@@ -26617,7 +26617,6 @@ DOMAIN-SUFFIX,full:clients1.google.com
 DOMAIN-SUFFIX,full:cloudaicompanion.googleapis.com
 DOMAIN-SUFFIX,full:cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,full:cloudsync-prod.s3.amazonaws.com
-DOMAIN-SUFFIX,full:configuration-lb.ls-apple.com.akadns.net
 DOMAIN-SUFFIX,full:copilot-proxy.githubusercontent.com
 DOMAIN-SUFFIX,full:copilot-telemetry-service.githubusercontent.com
 DOMAIN-SUFFIX,full:copilot-telemetry.githubusercontent.com
@@ -26930,7 +26929,6 @@ DOMAIN-SUFFIX,full:psg-int-eastus.cloudapp.net
 DOMAIN-SUFFIX,full:pubg1.battleye.com
 DOMAIN-SUFFIX,full:public-us-pingsx.api.clonoth.com
 DOMAIN-SUFFIX,full:publicca.googleapis.com
-DOMAIN-SUFFIX,full:push-apple.com.akadns.net
 DOMAIN-SUFFIX,full:pvr-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,full:q676790b.pmhcjk.com
 DOMAIN-SUFFIX,full:qualcomm.sc.omtrdc.net
@@ -27283,7 +27281,6 @@ DOMAIN-SUFFIX,full:wwis-dubc1-vip96.adobe.com
 DOMAIN-SUFFIX,full:wwis-dubc1-vip97.adobe.com
 DOMAIN-SUFFIX,full:wwis-dubc1-vip98.adobe.com
 DOMAIN-SUFFIX,full:wwis-dubc1-vip99.adobe.com
-DOMAIN-SUFFIX,full:www-cdn.icloud.com.akadns.net
 DOMAIN-SUFFIX,full:www.microsoft.com
 DOMAIN-SUFFIX,full:www.quora.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,full:xtls.github.io
