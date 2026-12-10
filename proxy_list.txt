@@ -17067,7 +17067,6 @@ DOMAIN-SUFFIX,ntp.se
 DOMAIN-SUFFIX,ntp.t.ring.gr.jp
 DOMAIN-SUFFIX,ntp.tohoku.ac.jp
 DOMAIN-SUFFIX,ntp.tut.ac.jp
-DOMAIN-SUFFIX,ntp.ufe.cz
 DOMAIN-SUFFIX,ntp0.ring.gr.jp
 DOMAIN-SUFFIX,ntp1.jst.mfeed.ad.jp
 DOMAIN-SUFFIX,ntp1.plala.or.jp
@@ -19283,6 +19282,8 @@ DOMAIN-SUFFIX,qwant.com
 DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz
 DOMAIN-SUFFIX,qysg8.buzz
@@ -22496,7 +22497,6 @@ DOMAIN-SUFFIX,timdir.com
 DOMAIN-SUFFIX,time-messenger.ru
 DOMAIN-SUFFIX,time.com
 DOMAIN-SUFFIX,time.gov
-DOMAIN-SUFFIX,time.nrc.ca
 DOMAIN-SUFFIX,timefxapp.com
 DOMAIN-SUFFIX,timelinestoryteller.com
 DOMAIN-SUFFIX,timerbank.ru
@@ -26866,12 +26866,9 @@ DOMAIN-SUFFIX,full:ntdofifreemobile-tgc.cdn.hinet.net
 DOMAIN-SUFFIX,full:ntdofifreepc-tgc.cdn.hinet.net
 DOMAIN-SUFFIX,full:ntdofifreetv-tgc.cdn.hinet.net
 DOMAIN-SUFFIX,full:ntdofifreevcpc-tgc.cdn.hinet.net
-DOMAIN-SUFFIX,full:ntp-b.nist.gov
-DOMAIN-SUFFIX,full:ntp-c.colorado.edu
-DOMAIN-SUFFIX,full:ntp-d.nist.gov
-DOMAIN-SUFFIX,full:ntp-wwv.nist.gov
 DOMAIN-SUFFIX,full:ntp.time.nl
 DOMAIN-SUFFIX,full:ntp.ubuntu.com
+DOMAIN-SUFFIX,full:ntp.ufe.cz
 DOMAIN-SUFFIX,full:ntp0.ntp-servers.net
 DOMAIN-SUFFIX,full:ntp1.ntp-servers.net
 DOMAIN-SUFFIX,full:ntp1.time.nl
@@ -27068,6 +27065,7 @@ DOMAIN-SUFFIX,full:static.siege-amazon.com
 DOMAIN-SUFFIX,full:statics-marketingsites-eas-ms-com.akamaized.net
 DOMAIN-SUFFIX,full:statics-marketingsites-eus-ms-com.akamaized.net
 DOMAIN-SUFFIX,full:statics-marketingsites-wcus-ms-com.akamaized.net
+DOMAIN-SUFFIX,full:stdtime.gov.hk
 DOMAIN-SUFFIX,full:steambroadcast.akamaized.net
 DOMAIN-SUFFIX,full:steamcdn-a.akamaihd.net
 DOMAIN-SUFFIX,full:steamcloudsweden.blob.core.windows.net
@@ -27110,11 +27108,16 @@ DOMAIN-SUFFIX,full:time-e-wwv.nist.gov
 DOMAIN-SUFFIX,full:time.apple.com
 DOMAIN-SUFFIX,full:time.asia.apple.com
 DOMAIN-SUFFIX,full:time.aws.com
+DOMAIN-SUFFIX,full:time.chu.nrc.ca
 DOMAIN-SUFFIX,full:time.cloudflare.com
 DOMAIN-SUFFIX,full:time.euro.apple.com
 DOMAIN-SUFFIX,full:time.facebook.com
 DOMAIN-SUFFIX,full:time.google.com
+DOMAIN-SUFFIX,full:time.hko.hk
 DOMAIN-SUFFIX,full:time.nist.gov
+DOMAIN-SUFFIX,full:time.nrc.ca
+DOMAIN-SUFFIX,full:time.smg.gov.mo
+DOMAIN-SUFFIX,full:time.ufe.cz
 DOMAIN-SUFFIX,full:time.windows.com
 DOMAIN-SUFFIX,full:time1.facebook.com
 DOMAIN-SUFFIX,full:time1.google.com
@@ -27159,11 +27162,7 @@ DOMAIN-SUFFIX,full:ubistatic7-a.akamaihd.net
 DOMAIN-SUFFIX,full:ubistatic8-a.akamaihd.net
 DOMAIN-SUFFIX,full:ubistatic9-a.akamaihd.net
 DOMAIN-SUFFIX,full:ulrichsweb.serialssolutions.com
-DOMAIN-SUFFIX,full:ut1-time.colorado.edu
 DOMAIN-SUFFIX,full:ut1-wwv.nist.gov
-DOMAIN-SUFFIX,full:utcnist.colorado.edu
-DOMAIN-SUFFIX,full:utcnist2.colorado.edu
-DOMAIN-SUFFIX,full:utcnist3.colorado.edu
 DOMAIN-SUFFIX,full:uts-api.itunes.apple.com
 DOMAIN-SUFFIX,full:ve-dash-uk-live.akamaized.net
 DOMAIN-SUFFIX,full:ve-uhd-push-uk-live.akamaized.net
