@@ -19284,6 +19284,7 @@ DOMAIN-SUFFIX,qwant.de
 DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz
@@ -26559,7 +26560,11 @@ DOMAIN-SUFFIX,full:adobeereg.com
 DOMAIN-SUFFIX,full:afa7f374f51cc8991.awsglobalaccelerator.com
 DOMAIN-SUFFIX,full:agb9r0ad.qllfkl.com
 DOMAIN-SUFFIX,full:ai.google.dev
+DOMAIN-SUFFIX,full:aicode.clients.google.com
+DOMAIN-SUFFIX,full:aicode.clients6.google.com
+DOMAIN-SUFFIX,full:alkalicore-pa.clients.google.com
 DOMAIN-SUFFIX,full:alkalicore-pa.clients6.google.com
+DOMAIN-SUFFIX,full:alkalimakersuite-pa.clients.google.com
 DOMAIN-SUFFIX,full:alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,full:alt1-mtalk.google.com
 DOMAIN-SUFFIX,full:alt2-mtalk.google.com
@@ -26575,6 +26580,7 @@ DOMAIN-SUFFIX,full:angle.com.tw
 DOMAIN-SUFFIX,full:anime-rule34-world.b-cdn.net
 DOMAIN-SUFFIX,full:antigravity-pa.googleapis.com
 DOMAIN-SUFFIX,full:antigravity.googleapis.com
+DOMAIN-SUFFIX,full:antigravity.static.usercontent.goog
 DOMAIN-SUFFIX,full:aod-pod-uk-live.akamaized.net
 DOMAIN-SUFFIX,full:api-p.videomarket.jp
 DOMAIN-SUFFIX,full:api.viu.now.com
@@ -27187,6 +27193,7 @@ DOMAIN-SUFFIX,full:vscode.blob.core.windows.net
 DOMAIN-SUFFIX,full:vscode.search.windows.net
 DOMAIN-SUFFIX,full:vsmarketplacebadge.apphb.com
 DOMAIN-SUFFIX,full:wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+DOMAIN-SUFFIX,full:webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN-SUFFIX,full:webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,full:weblive-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,full:weblivea-hamivideo.cdn.hinet.net
